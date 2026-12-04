@@ -70,6 +70,7 @@ SITES = {
         "vars": {
             "me": "https://source.tiagoagueda.com/tiagoagueda",
             "postulo": "https://source.tiagoagueda.com/postulo/postulo",
+            "openskylines": "https://source.tiagoagueda.com/tiagoagueda/open-skylines",
             # The profile page follows the visitor's language, so the links
             # to a given language go to the file itself.
             "en": f"{FORGEJO_FILES}/README.md",
@@ -82,6 +83,7 @@ SITES = {
         "vars": {
             "me": "https://github.com/tiagoagueda",
             "postulo": "https://github.com/tiagoagueda/postulo",
+            "openskylines": "https://github.com/tiagoagueda/open-skylines",
             "en": "https://github.com/tiagoagueda",
             "fr": f"{GITHUB_FILES}/README.fr.md",
             "pt": f"{GITHUB_FILES}/README.pt.md",
